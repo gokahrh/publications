@@ -1,0 +1,2 @@
+The past week has been lessons on becoming a cyber security enthusiast.
+This started from lessons on differences between GUI and CLI Operating Systems; advantages and disadvantages of them; command prompt versus powershell; how Gitbash is used to simplify all the commands needed to troubleshoot problems; etc. We have also praciced how to launch gitbash in three ways using program files folder; desktop icon of gitbash; and the run command. Also there were many lessons on gitbash commands such as mkdir; ls; cd ..; clear; touch; cat; echo; rm; mv; cp etc.

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple LMS Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f6f8;
+        }
+
+        header {
+            background: #2d3e50;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #34495e;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 25px;
+            transition: background 0.2s;
+        }
+
+        nav a:hover {
+            background: #2d3e50;
+        }
+
+        section {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+            padding: 30px;
+        }
+
+        h2 {
+            color: #2d3e50;
+        }
+
+        .courses {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .course {
+            flex: 1 1 200px;
+            background: #eaf1f6;
+            border-radius: 6px;
+            padding: 15px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            padding: 8px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+
+        .contact-form button {
+            background: #2d3e50;
+            color: #fff;
+            border: none;
+            padding: 10px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background: #34495e;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Simple LMS Demo</h1>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#goals">Our Goals</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section id="home">
+        <h2>Home</h2>
+        <p>Welcome to our Learning Management System demo. Explore our courses and discover how we help you achieve your
+            learning goals!</p>
+    </section>
+    <section id="about">
+        <h2>About</h2>
+        <p>Our LMS is designed to provide a simple, effective, and engaging learning experience for everyone. We believe
+            in accessible education for all.</p>
+    </section>
+    <section id="goals">
+        <h2>Our Goals</h2>
+        <ul>
+            <li>Empower learners with quality content</li>
+            <li>Foster a collaborative learning environment</li>
+            <li>Support lifelong learning</li>
+        </ul>
+    </section>
+    <section id="courses">
+        <h2>Courses</h2>
+        <div class="courses">
+            <div class="course">
+                <h3>Web Development Basics</h3>
+                <p>Learn HTML, CSS, and JavaScript fundamentals.</p>
+            </div>
+            <div class="course">
+                <h3>Cyber Security Essentials</h3>
+                <p>Learn essential cybersecurity concepts and best practices.</p>
+            </div>
+            <div class="course">
+                <h3>Python Programming</h3>
+                <p>Start coding in Python with hands-on examples.</p>
+            </div>
+            <div class="course">
+                <h3>Data Science Intro</h3>
+                <p>Explore data analysis and visualization techniques.</p>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contact</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+</body>
+
+</html>
